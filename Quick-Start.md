@@ -57,7 +57,7 @@ you should see similar output (cmake messages are removed and the actual termina
 ```
  ================================= QuickStart =================================
   TestOK                                                              [Passed]
-[/home/ondrej/programming/otest2/examples/quick-start/quick.ot2:31] quick-start::QuickStart::TestFailed: check 'a == b' has failed
+[.../examples/quick-start/quick.ot2:31] quick-start::QuickStart::TestFailed: check 'a == b' has failed
     a = 10
     b = 9
   TestFailed                                                          [Failed]
