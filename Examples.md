@@ -1,1 +1,0 @@
-1. [Quick Start](example-quick-start)
