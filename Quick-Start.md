@@ -57,8 +57,8 @@ you should see similar output (cmake messages are removed and the actual termina
 ```
  ================================= QuickStart =================================
   TestOK                                                              [Passed]
-[.../examples/quick-start/quick.ot2:31] quick-start::QuickStart::TestFailed: c
-heck 'a == b' has failed
+[.../examples/quick-start/quick.ot2:31] quick-start::QuickStart::TestFailed: che
+ck 'a == b' has failed
     a = 10
     b = 9
   TestFailed                                                          [Failed]
