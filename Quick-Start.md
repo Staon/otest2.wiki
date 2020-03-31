@@ -1,3 +1,5 @@
+[Full example](../blob/master/examples/quick-start)
+
 Let's get a simple example. Create file quick.ot2:
 
 ```c++
