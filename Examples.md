@@ -221,4 +221,9 @@ If you compile and run this test you'll got similar output (without added line n
 * line 09: the tear-down method of the test case object is invoked. _fixture4_ is destroyed in.
 * line 10: the test case object reports its result.
 * line 11: the test case object is destroyed. During its destruction _fixture3_ is destroyed too.
-* line 12: the second test case is created and the shadowing _fixture1_ too...
+* line 12: the second test case is created and the shadowing _fixture1_ too.
+* line 15: the second test case ends up successfully and it reports that fact.
+* line 16: the tear-down method of the second test case is invoked and the shadowing _fixture1_ is destroyed.
+* line 17: the tear-down method of the suite is invoked and the _fixture2_ is destroyed in.
+* line 18: the suite object ends up without success and it reports that.
+* line 20: the suite object is destroyed. During its destruction _fixture1_ is destroyed too.
