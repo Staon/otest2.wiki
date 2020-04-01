@@ -11,4 +11,4 @@ In the sake of the second goal, the framework allows to make own implementations
 
 The last goal means working IDE functions like code assistance with the test DSL files. The test files are valid C++ files, so everything works instantly with no needed effort.
 
-The best way to explore the framework is following of [[the examples|Examples]]. More deep insight can be got in the [[reference documentation|Reference]]. A guide how to compile and install the framework in your environment can be found in the [[install guide|Install-Guide]].
+The best way to explore the framework is following [[the examples|Examples]]. More deep insight can be got in the [[reference documentation|Reference]]. A guide how to compile and install the framework in your environment can be found in the [[install guide|Install-Guide]].
