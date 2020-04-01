@@ -7,6 +7,6 @@ The framework follows several design goals:
 
 The first goal is reached by a pre-processor based on the [libclang](https://clang.llvm.org/docs/Tooling.html) which offers a full C++ parser. The OTest2 test descriptions are valid C++ sources extended by some annotations (the annotations are hidden in macros). These files are parsed by the pre-processor and transformed into  C++ sources extended by all needed service code like filling filenames and line numbers into assertions, enveloping of testing code into classes, registration of factory functions of suites and cases or distribution of fixture variables between testing objects.
 
-In the sake of the second goal, the framework allows to make own implementation of several crucial parts: user can define own assertions, own catcher of unhandled exceptions, own main loop or own test reporter. So the framework can be easily integrated into your specific development environment.
+In the sake of the second goal, the framework allows to make own implementations of several crucial parts like custom assertions, catchers of unhandled exceptions or test reporters. The framework can be easily integrated with your custom main loop. Generally, it doesn't matter what is your development environment. You can plug the framework in. More about extending of the framework [[here|Extending-Framework]].
 
-The last goal means working IDE functions like code assistance with the test DSL files. The test files are valid C++ code so everything works instantly.
+The last goal means working IDE functions like code assistance with the test DSL files. The test files are valid C++ files, so everything works instantly with no needed effort.
