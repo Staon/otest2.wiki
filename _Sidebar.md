@@ -1,4 +1,4 @@
-* [[Home|OTest2]]
+* [[Home|Home]]
 * [[Examples|Examples]]
   * [[Quick Start|Examples#quick-start]]
   * [[Fixtures|Examples#fixtures]]
