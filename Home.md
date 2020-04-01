@@ -1,5 +1,3 @@
-# OTest2 home
-
 _OTest2_ is a small C++ framework designated for writing of any kind automated tests (unit tests, integration tests, etc.). Its design is derived from an older project of mine written while I was working in [Aveco](http://www.aveco.com/) - that's the 2 in the name. As far as I know the original project is still in use.
 
 The framework follows several design goals:
