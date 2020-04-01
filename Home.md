@@ -10,3 +10,5 @@ The first goal is reached by a pre-processor based on the [libclang](https://cla
 In the sake of the second goal, the framework allows to make own implementations of several crucial parts like custom assertions, catchers of unhandled exceptions or test reporters. The framework can be easily integrated with your custom main loop. Generally, it doesn't matter what is your development environment. You can plug the framework in. More about extending of the framework [[here|Extending-Framework]].
 
 The last goal means working IDE functions like code assistance with the test DSL files. The test files are valid C++ files, so everything works instantly with no needed effort.
+
+The best way to explore the framework is following of [[the examples|Examples]]. More deep insight can be got in the [[reference documentation|Reference]]. A guide how to compile and install the framework in your environment can be found in the [[install guide|Install-Guide]].
