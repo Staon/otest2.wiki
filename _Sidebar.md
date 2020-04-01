@@ -1,2 +1,3 @@
-* Examples
-  * [[Quick Start|Quick-Start]]
+* [[Examples|Examples]]
+  * [[Quick Start|Examples#quick-start]]
+  * [[Fixtures|Examples#fixtures]]
